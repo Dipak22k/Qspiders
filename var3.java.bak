@@ -1,0 +1,16 @@
+//varibles characteristics
+class var3 
+{
+	public static void main(String[] args)
+	{
+		int a = 10;
+		System.out.println(a);
+	}	
+	
+		{
+			char a = 'A';
+			System.out.println(a);
+		}
+			
+	
+}

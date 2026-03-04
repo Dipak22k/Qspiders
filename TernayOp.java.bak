@@ -1,0 +1,12 @@
+import java.util.Scanner;
+class TernaryOp
+{
+	public static void main(String[] args) 
+	{
+		
+		System.out.println("Enter your Character: ");
+		Scanner ch = new Scanner(System.in).next().toUpperCase().charAt(0);
+		
+		System.out.println(ch);
+	}
+}
