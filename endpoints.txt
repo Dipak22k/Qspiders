@@ -1,0 +1,25 @@
+endpoints:
+1.static - just copy as your application
+2.dynamic - add a value to application
+
+how to identify whether it is static or dynamic ;
+/username - it is static endpoint {just copy and then paste}
+{username} - it is a dynamic endpoint {write a value}
+eg: {username} =>  /dipak
+
+
+postman 
+1.create workspace 
+2.create collection as per the servers 
+3.then create request {GET,POST,DELETE,PUT,PATCH}
+4.when you create request then add the base url of the application
+- paste the url in the request 
+
+******DEMO - SHOPPER STACK ******
+1.register as a shopper - method - POST {base url /endpoint}
+2.after creating '1' , method - GET (base url / {shopper id = dynamic endpoint}- created at 1 which named as the userID)
+
+3.get
+Find Shopper data by shopperId - by after the login request
+
+4.Shopper Login : before login , get login email and pass , role then pass that data into the shopper login and 
